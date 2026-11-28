@@ -36,16 +36,17 @@ No installation is required. Application files are directly inside the ZIP; keep
 - Download video with audio or audio only, with quality and format choices including MP3 presets up to 320 kb/s. Available quality depends on the source.
 - Preview available artwork, titles, duration and source information before downloading.
 - Select individual playlist items, select all, clear or invert a selection, and enter omissions as compact number ranges. Optional renumbering is available.
-- Download a selected time segment. Split a continuous recording into individual tracks when the source provides valid chapter timings, with chapter selection in the preview.
-- Organize music into album folders and independently write available metadata and embedded artwork. Album numbering restarts in each album folder.
+- **Visual segment selection:** set both ends on a timeline, preview a frame or briefly play around either cut, and fine-tune the time with the keyboard or time fields. Small previews during movement depend on the source.
+- Split a continuous recording into individual tracks when the source provides valid chapter timings, with chapter selection in the preview.
+- Organize music into album folders and write available metadata. For audio playlists, choose individual embedded artwork or a shared cover from cover.jpg or the playlist image. Album numbering restarts in each album folder.
 - Optionally create **cover.jpg**, an **album.m3u8** playback list and an **album.txt** overview with source links.
 - Check for duplicates in the chosen destination and its subfolders. A reusable local folder index speeds up subsequent searches.
-- Review completed, failed and skipped items with available titles, source links and actual error messages. Retry unfinished items while keeping successful downloads.
+- Review completed, missing and skipped items with titles, source links and error messages. Retry unfinished items. For a partially downloaded audio playlist, find a replacement by title and artist or supply a link and save it under the assigned track number.
 - Optionally save unfinished queue jobs and offer to restore them after restarting the application, including their order and paused state.
 - Use an optional download history to locate files, copy source links, repeat downloads or remove records without deleting media. Quickly choose among five recent destinations.
 - Keep downloading while minimized or behind another application. Optional Always on top, contextual help and silent Windows completion notifications are available.
 - Search for alternative recordings in a side panel and review available information before choosing a different link.
-- View included component information, licenses and offline guides in **About**. Check GitHub for application updates and update yt-dlp separately from the application.
+- View component information, licenses and offline guides in **About**. MediaGrabber can check for app updates. It checks for yt-dlp updates at startup or on demand and installs them after you approve.
 
 ### Languages
 
@@ -73,9 +74,9 @@ Fast cuts preserve the video encoding but can have imprecise boundaries. The opt
 
 ### What's new
 
-Version **4.3.0** brings together Basic and Advanced modes, remembered download preferences, batch links with individual settings, history/queue backup, queue pause and reordering, sleep protection, audio loudness options and optional SponsorBlock editing. Subtitle fallback and chapter-track results have also been improved.
+Version **4.6.1** adds a visual segment editor with timeline previews and fine keyboard controls, missing-track replacement for audio playlists, shared or individual album artwork, and startup checks for yt-dlp with confirmation before installation.
 
-**[Read the 4.3.0 release notes in English and Czech](https://github.com/petrjones/MediaGrabber/releases/tag/v4.3.0)**
+**[Read the 4.6.1 release notes in English and Czech](https://github.com/petrjones/MediaGrabber/releases/tag/v4.6.1)**
 
 ### Free use and voluntary support
 
@@ -115,16 +116,17 @@ Instalace není potřeba. Soubory aplikace jsou přímo v kořeni ZIPu; rozbalen
 - Stažení videa se zvukem nebo samotné zvukové stopy, výběr kvality a formátu včetně předvoleb MP3 až 320 kb/s. Dostupná kvalita závisí na zdroji.
 - Náhled dostupného obrázku, názvu, délky a údajů o zdroji před stahováním.
 - Výběr jednotlivých položek playlistu, označení všech, zrušení či inverze výběru a zadání vynechání číselnými rozsahy. Volitelné přečíslování.
-- Stažení zvoleného časového úseku. Rozdělení souvislého záznamu na jednotlivé skladby, pokud zdroj poskytuje platné časové kapitoly, s výběrem kapitol v náhledu.
-- Uspořádání hudby do albových složek a nezávislý zápis dostupných metadat a vložených obalů. Číslování začíná v každé albové složce znovu.
+- **Vizuální výběr úseku:** nastavte oba konce na časové ose, zobrazte snímek nebo krátce přehrajte okolí střihu a dolaďte časy klávesnicí či v časových polích. Malé náhledy při posouvání závisí na zdroji.
+- Rozdělení souvislého záznamu na jednotlivé skladby podle časových kapitol dodaných zdrojem, s výběrem kapitol v náhledu.
+- Uspořádání hudby do albových složek a zápis dostupných metadat. U zvukového playlistu lze zvolit samostatné obaly skladeb nebo společný obal ze souboru cover.jpg či obrázku playlistu. Číslování začíná v každé albové složce znovu.
 - Volitelné vytvoření obalu **cover.jpg**, seznamu skladeb **album.m3u8** a přehledu **album.txt** se zdrojovými odkazy.
 - Kontrola duplicit v cílové složce včetně podsložek. Uložený místní index urychluje další hledání.
-- Přehled dokončených, neúspěšných a přeskočených položek s dostupnými názvy, odkazy a skutečnými chybovými zprávami. Opakování nedokončených položek se zachováním hotových souborů.
+- Přehled dokončených, chybějících a přeskočených položek s názvy, odkazy a chybovými zprávami. Nedokončené položky lze zopakovat. U částečně staženého zvukového playlistu můžete podle názvu a interpreta najít náhradu nebo vložit odkaz a uložit skladbu pod odpovídajícím číslem.
 - Volitelné ukládání rozpracované fronty s nabídkou obnovení po dalším spuštění, včetně pořadí a pozastavení.
 - Volitelná historie pro zobrazení souboru, kopírování zdrojového odkazu, opakování stažení či odstranění záznamu bez smazání médií. Rychlý výběr z pěti posledních cílových složek.
 - Stahování pokračuje i při minimalizaci nebo překrytí jiným oknem. K dispozici je režim Vždy navrchu, bublinová nápověda a tichá oznámení Windows.
 - Hledání alternativních nahrávek v bočním panelu s možností posoudit dostupné údaje před výběrem jiného odkazu.
-- Dialog **O aplikaci** s informacemi o součástech, licencemi a místními návody. Kontrola aktualizací aplikace přes GitHub a samostatná aktualizace yt-dlp přímo z programu.
+- Dialog **O aplikaci** s informacemi o součástech, licencemi a místními návody. MediaGrabber může kontrolovat vlastní aktualizace. Dostupnost aktualizace yt-dlp ověří při spuštění či na vyžádání a nainstaluje ji po potvrzení.
 
 ### Jazyky
 
@@ -152,9 +154,9 @@ Rychlý střih zachovává kódování obrazu, ale může mít nepřesné hranic
 
 ### Co je nového
 
-Verze **4.3.0** spojuje Základní a Rozšířený režim, zapamatování předvoleb, hromadné odkazy s individuálním nastavením, zálohu historie a fronty, pozastavení a změnu pořadí, ochranu před uspáním, srovnání hlasitosti zvuku a volitelný SponsorBlock. Vylepšeno je také chování při chybách titulků a počítání skladeb podle kapitol.
+Verze **4.6.1** přidává vizuální výběr úseku s náhledy a jemným doladěním klávesnicí, náhradu chybějících skladeb, společné či individuální obaly zvukových playlistů a kontrolu aktualizací yt-dlp při spuštění s potvrzením instalace.
 
-**[Přečíst poznámky k vydání 4.3.0 anglicky a česky](https://github.com/petrjones/MediaGrabber/releases/tag/v4.3.0)**
+**[Přečíst poznámky k vydání 4.6.1 anglicky a česky](https://github.com/petrjones/MediaGrabber/releases/tag/v4.6.1)**
 
 ### Zdarma a s dobrovolnou podporou
 
