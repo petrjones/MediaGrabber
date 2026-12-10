@@ -8,7 +8,7 @@
 
 ## English
 
-**MediaGrabber by PJSoft is a free, portable Windows application for downloading videos, audio and playlists.** It provides a graphical interface for yt-dlp and FFmpeg, with Basic and Advanced controls for quality, subtitles, playlist selections, album organization, audio loudness and optional SponsorBlock editing.
+**MediaGrabber by PJSoft is a free, portable Windows application for downloading videos, audio and playlists.** It provides a graphical interface for yt-dlp and FFmpeg, with Basic and Advanced controls for quality, subtitles, playlist selections, album organization, audio loudness and optional SponsorBlock editing. It can also transcribe lectures and interviews or separate vocals from the backing track for karaoke.
 
 ### Download
 
@@ -23,6 +23,12 @@ MediaGrabber.exe
 No installation is required. Application files are directly inside the ZIP; keep the extracted files and subfolders together.
 
 **Requirements:** Windows 10 version 1809 or later / Windows 11, 64-bit.
+
+### Process a local file
+
+Use **Process file** to create SRT subtitles or a TXT transcript from an audio or video file. For example, turn a recording of a lecture into text you can read and search. For music, save the vocals and instrumental backing as separate WAV files for karaoke or practice. Results are saved next to the source file.
+
+Six multilingual Whisper models support Czech and other languages. Choose Tiny, Base, Small, Medium, Large v3 Turbo or Large v3. Small is the default. The selector shows the size of each model and offers guidance on speed, accuracy and hardware requirements. The app asks before downloading the required tools and model. Once these are available, processing runs on your computer without an internet connection or an API key.
 
 ### Main features
 
@@ -74,13 +80,13 @@ Fast cuts preserve the video encoding but can have imprecise boundaries. The opt
 
 ### What's new
 
-Version **4.6.1** adds a visual segment editor with timeline previews and fine keyboard controls, missing-track replacement for audio playlists, shared or individual album artwork, and startup checks for yt-dlp with confirmation before installation.
+Version **4.8.2** adds local subtitles and transcripts, six Whisper models with guidance, and separation of vocals and accompaniment. The **Process file** dialog makes output filenames easier to read. The button now has a tooltip. The PJSoft website link in **About** opens the Czech, English, German or Spanish site according to the app language, with English for the other languages.
 
-**[Read the 4.6.1 release notes in English and Czech](https://github.com/petrjones/MediaGrabber/releases/tag/v4.6.1)**
+**[Read the 4.8.2 release notes in English and Czech](https://github.com/petrjones/MediaGrabber/releases/tag/v4.8.2)**
 
 ### Free use and voluntary support
 
-MediaGrabber is free and will remain free. Contributions toward further development are entirely voluntary. Contributing or declining has no effect on application functionality.
+MediaGrabber is free. Contributions toward further development are entirely voluntary. Contributing or declining has no effect on application functionality.
 
 The application includes a support option for those who wish to help with development, testing, translations and ongoing maintenance. Included third-party components retain their respective licenses; details are provided with the application.
 
@@ -88,7 +94,7 @@ The application includes a support option for those who wish to help with develo
 
 ## Česky
 
-**MediaGrabber od PJSoft je bezplatná přenosná aplikace pro Windows ke stahování videí, zvuku a playlistů.** Nabízí grafické rozhraní pro yt-dlp a FFmpeg se Základním a Rozšířeným ovládáním kvality, titulků, položek playlistu, uspořádání alb, hlasitosti zvuku a volitelného střihu pomocí SponsorBlocku.
+**MediaGrabber od PJSoft je bezplatná přenosná aplikace pro Windows ke stahování videí, zvuku a playlistů.** Nabízí grafické rozhraní pro yt-dlp a FFmpeg se Základním a Rozšířeným ovládáním kvality, titulků, položek playlistu, uspořádání alb, hlasitosti zvuku a volitelného střihu pomocí SponsorBlocku. Umí také přepsat přednášky a rozhovory nebo oddělit zpěv od doprovodu pro karaoke.
 
 ### Stažení
 
@@ -103,6 +109,12 @@ MediaGrabber.exe
 Instalace není potřeba. Soubory aplikace jsou přímo v kořeni ZIPu; rozbalené soubory a podsložky ponechte pohromadě.
 
 **Požadavky:** Windows 10 verze 1809 nebo novější / Windows 11, 64 bitů.
+
+### Zpracování souborů z počítače
+
+Pod tlačítkem **Zpracovat soubor** můžete z videa či zvukového souboru vytvořit titulky SRT nebo textový přepis TXT. Třeba záznam přednášky tak můžete číst a vyhledávat v něm. Z hudební nahrávky lze uložit zpěv a instrumentální doprovod do samostatných souborů WAV, například pro karaoke nebo nácvik zpěvu. Výsledky se ukládají vedle zdrojového souboru.
+
+Šest vícejazyčných modelů Whisper podporuje češtinu i další jazyky. Na výběr jsou Tiny, Base, Small, Medium, Large v3 Turbo a Large v3. Výchozí je Small. Nabídka ukazuje velikost modelů a nápověda popisuje rychlost, přesnost a nároky na počítač. Aplikace se před stažením potřebných nástrojů a modelu zeptá. Po jejich stažení probíhá zpracování na počítači bez internetu a bez klíče API.
 
 ### Hlavní funkce
 
@@ -154,12 +166,12 @@ Rychlý střih zachovává kódování obrazu, ale může mít nepřesné hranic
 
 ### Co je nového
 
-Verze **4.6.1** přidává vizuální výběr úseku s náhledy a jemným doladěním klávesnicí, náhradu chybějících skladeb, společné či individuální obaly zvukových playlistů a kontrolu aktualizací yt-dlp při spuštění s potvrzením instalace.
+Verze **4.8.2** přidává místní tvorbu titulků a přepisů, šest modelů Whisper s nápovědou a oddělení zpěvu od doprovodu. V dialogu **Zpracovat soubor** jsou čitelnější názvy výsledků a tlačítko má bublinovou nápovědu. Odkaz na web PJSoft v okně **O aplikaci** otevírá českou, anglickou, německou či španělskou verzi podle jazyka aplikace. Pro ostatní jazyky otevře anglickou verzi.
 
-**[Přečíst poznámky k vydání 4.6.1 anglicky a česky](https://github.com/petrjones/MediaGrabber/releases/tag/v4.6.1)**
+**[Přečíst poznámky k vydání 4.8.2 anglicky a česky](https://github.com/petrjones/MediaGrabber/releases/tag/v4.8.2)**
 
 ### Zdarma a s dobrovolnou podporou
 
-MediaGrabber je zdarma a zůstane zdarma. Příspěvky na další vývoj jsou zcela dobrovolné. Příspěvek ani jeho odmítnutí nemají vliv na funkčnost aplikace.
+MediaGrabber je zdarma. Příspěvky na další vývoj jsou zcela dobrovolné. Příspěvek ani jeho odmítnutí nemají vliv na funkčnost aplikace.
 
 Pokud chcete pomoci s vývojem, testováním, překlady a průběžnou údržbou, můžete využít možnost podpory přímo v aplikaci. Přibalené součásti třetích stran si ponechávají vlastní licence; podrobnosti jsou součástí programu.
